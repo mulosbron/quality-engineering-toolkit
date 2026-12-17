@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://sqa-testing-skillset.local/schemas/interrogation-questionnaire.schema.json",
+  "$id": "https://quality-engineering-toolkit.local/schemas/interrogation-questionnaire.schema.json",
   "title": "Greenfield Interrogation Questionnaire Ledger",
   "description": "Tracks every discovery question across all 4 Greenfield rounds so zero open questions or hidden assumptions remain before blueprint generation.",
   "type": "object",

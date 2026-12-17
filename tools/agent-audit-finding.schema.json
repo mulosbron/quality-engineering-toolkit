@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://sqa-testing-skillset.local/schemas/agent-audit-finding.schema.json",
+  "$id": "https://quality-engineering-toolkit.local/schemas/agent-audit-finding.schema.json",
   "title": "Parallel Subagent Audit Findings Contract",
   "description": "Strict output contract emitted by every specialist agent during Mode B (Existing Project Parallel Audit).",
   "type": "object",

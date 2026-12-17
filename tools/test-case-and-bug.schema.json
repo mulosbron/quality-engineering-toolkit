@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://sqa-testing-skillset.local/schemas/test-case-and-bug.schema.json",
+  "$id": "https://quality-engineering-toolkit.local/schemas/test-case-and-bug.schema.json",
   "title": "Standard Test Case & Bug Report Schema",
   "description": "Structured definitions for Test Case Forms and Defect/Bug Reports grounded in Chapter 7 (Test Process & Management).",
   "type": "object",

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://sqa-testing-skillset.local/schemas/review-checklist.schema.json",
+  "$id": "https://quality-engineering-toolkit.local/schemas/review-checklist.schema.json",
   "title": "Formal Technical Review (FTR) & SDLC Inspection Checklist Schema",
   "description": "Models Peer, Joint, and Formal Technical Reviews (Audit, Inspection, Walk-through) with 6-stage lifecycle and phase-specific checklists (Chapter 8).",
   "type": "object",

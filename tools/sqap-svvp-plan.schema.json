@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://sqa-testing-skillset.local/schemas/sqap-svvp-plan.schema.json",
+  "$id": "https://quality-engineering-toolkit.local/schemas/sqap-svvp-plan.schema.json",
   "title": "IEEE 730 SQAP & IEEE 1012 SVVP Structured Plan",
   "description": "Structured representation of Software Quality Assurance Plan (IEEE Std 730-2002) and Software Verification & Validation Plan (IEEE Std 1012-2004).",
   "type": "object",

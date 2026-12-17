@@ -1,4 +1,4 @@
-# SQA & Software Testing Multi-Agent Skillset
+# Quality Engineering Toolkit: SQA & Software Testing
 
 A production-ready, fully English multi-agent skillset for **Software Quality Assurance (SQA)** and **Software Testing**, engineered for two core workflows:
 
@@ -10,9 +10,9 @@ A production-ready, fully English multi-agent skillset for **Software Quality As
 ## Directory Structure
 
 ```text
-sqa-testing-skillset/
-  skill.md                                    # Master orchestrator rules & dual-mode routing
-  readme.md                                   # Documentation, usage guide & CLI examples
+quality-engineering-toolkit/
+  SKILL.md                                    # Master orchestrator rules & dual-mode routing
+  README.md                                   # Documentation, usage guide & CLI examples
   agents/
     quality-standards-architect.md            # ISO 9000/9126, FURPS, CUPRIMDSO, CoQ, IEEE 730/1012
     agile-qa-coach.md                         # Traditional vs Agile/Scrum QA, Shift-Left, Debugging
@@ -51,7 +51,7 @@ sqa-testing-skillset/
 
 ### Mode A: Greenfield Project (Relentless Interrogation)
 Prompt your orchestrator agent with `skill.md` loaded:
-> "Use `sqa-testing-skillset` in **Greenfield Mode**. We are building a new fintech mobile + web wallet from scratch. Start Round 1 interrogation and do not produce the final blueprint until all open questions are closed."
+> "Use `quality-engineering-toolkit` in **Greenfield Mode**. We are building a new fintech mobile + web wallet from scratch. Start Round 1 interrogation and do not produce the final blueprint until all open questions are closed."
 
 Validate your interrogation ledger before locking the blueprint:
 ```bash
@@ -61,7 +61,7 @@ python3 scripts/interrogation_tracker.py --input ledger.json --verify
 
 ### Mode B: Existing Project (Parallel Subagent Audit)
 Prompt your orchestrator agent with `skill.md` loaded:
-> "Use `sqa-testing-skillset` in **Parallel Audit Mode** on `./my-repo`. Run `metrics_calculator.py`, dispatch all 7 specialist agents in parallel, and synthesize the Executive QA Audit Report."
+> "Use `quality-engineering-toolkit` in **Parallel Audit Mode** on `./my-repo`. Run `metrics_calculator.py`, dispatch all 7 specialist agents in parallel, and synthesize the Executive QA Audit Report."
 
 Run the bundled scripts directly from CLI:
 ```bash
