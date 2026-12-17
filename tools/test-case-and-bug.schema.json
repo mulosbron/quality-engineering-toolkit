@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sqa-testing-skillset.local/schemas/test-case-and-bug.schema.json",
+  "title": "Standard Test Case & Bug Report Schema",
+  "description": "Structured definitions for Test Case Forms and Defect/Bug Reports grounded in Chapter 7 (Test Process & Management).",
+  "type": "object",
+  "properties": {
+    "test_cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["test_case_id", "title", "level", "method", "execution_type", "preconditions", "steps", "expected_result"],
+        "properties": {
+          "test_case_id": { "type": "string", "pattern": "^TC-[0-9]{4}$" },
+          "requirement_id": { "type": "string" },
+          "title": { "type": "string" },
+          "level": { "type": "string", "enum": ["Unit", "Integration", "System", "Acceptance", "Regression"] },
+          "method": { "type": "string", "enum": ["Black Box", "White Box", "Gray Box"] },
+          "execution_type": { "type": "string", "enum": ["Manual", "Automated"] },
+          "preconditions": { "type": "array", "items": { "type": "string" } },
+          "test_data": { "type": "object" },
+          "steps": { "type": "array", "items": { "type": "string" } },
+          "expected_result": { "type": "string" },
+          "actual_result": { "type": "string" },
+          "status": { "type": "string", "enum": ["Not Run", "Pass", "Fail", "Blocked", "Skipped"] }
+        }
+      }
+    },
+    "bug_reports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["bug_id", "title", "reporter", "reported_date", "status", "severity", "priority", "description", "steps_to_reproduce", "expected_behavior", "actual_behavior"],
+        "properties": {
+          "bug_id": { "type": "string", "pattern": "^BUG-[0-9]{4}$" },
+          "title": { "type": "string" },
+          "reporter": { "type": "string" },
+          "assignee": { "type": "string" },
+          "reported_date": { "type": "string", "format": "date" },
+          "status": {
+            "type": "string",
+            "enum": ["New", "Assigned", "In Progress", "Fixed", "Retest", "Verified", "Reopened", "Closed", "Deferred"]
+          },
+          "severity": { "type": "string", "enum": ["Blocker", "Critical", "Major", "Minor", "Trivial"] },
+          "priority": { "type": "string", "enum": ["P0", "P1", "P2", "P3"] },
+          "environment": { "type": "string" },
+          "description": { "type": "string" },
+          "steps_to_reproduce": { "type": "array", "items": { "type": "string" } },
+          "expected_behavior": { "type": "string" },
+          "actual_behavior": { "type": "string" },
+          "root_cause_type": { "type": "string", "enum": ["Requirement", "Design", "Coding Error", "Environment", "Test Data", "Unknown"] }
+        }
+      }
+    }
+  }
+}

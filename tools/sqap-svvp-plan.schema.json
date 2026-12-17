@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sqa-testing-skillset.local/schemas/sqap-svvp-plan.schema.json",
+  "title": "IEEE 730 SQAP & IEEE 1012 SVVP Structured Plan",
+  "description": "Structured representation of Software Quality Assurance Plan (IEEE Std 730-2002) and Software Verification & Validation Plan (IEEE Std 1012-2004).",
+  "type": "object",
+  "required": ["project_name", "quality_model", "standards", "sqap_ieee_730", "svvp_ieee_1012", "quality_targets"],
+  "properties": {
+    "project_name": { "type": "string" },
+    "domain_criticality": { "type": "string", "enum": ["Low", "Medium", "High", "Safety-Critical"] },
+    "quality_model": { "type": "string", "enum": ["ISO 9126 / 25010", "HP FURPS", "IBM CUPRIMDSO", "Hybrid"] },
+    "standards": { "type": "array", "items": { "type": "string" } },
+    "sqap_ieee_730": {
+      "type": "object",
+      "required": ["purpose", "management_and_roles", "documentation_required", "standards_practices_conventions", "reviews_and_audits", "problem_reporting_and_corrective_action"],
+      "properties": {
+        "purpose": { "type": "string" },
+        "management_and_roles": { "type": "string" },
+        "documentation_required": { "type": "array", "items": { "type": "string" } },
+        "standards_practices_conventions": { "type": "array", "items": { "type": "string" } },
+        "reviews_and_audits": { "type": "array", "items": { "type": "string" } },
+        "problem_reporting_and_corrective_action": { "type": "string" },
+        "tools_techniques_methodologies": { "type": "array", "items": { "type": "string" } },
+        "risk_management": { "type": "string" }
+      }
+    },
+    "svvp_ieee_1012": {
+      "type": "object",
+      "required": ["verification_activities", "validation_activities", "integrity_level"],
+      "properties": {
+        "integrity_level": { "type": "integer", "minimum": 1, "maximum": 4 },
+        "verification_activities": { "type": "array", "items": { "type": "string" } },
+        "validation_activities": { "type": "array", "items": { "type": "string" } },
+        "vv_reporting_cadence": { "type": "string" }
+      }
+    },
+    "quality_targets": {
+      "type": "object",
+      "properties": {
+        "max_defect_density_per_kloc": { "type": "number" },
+        "min_mttf_hours": { "type": "number" },
+        "min_csat_score_1_to_5": { "type": "number", "minimum": 1, "maximum": 5 },
+        "prevention_appraisal_effort_pct": { "type": "number" }
+      }
+    }
+  }
+}
